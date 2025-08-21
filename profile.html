@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Profile | Foodie</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ff4d6d, #ffa751);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .profile-card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 35px;
+      width: 370px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .profile-pic {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #ff4d6d;
+      margin-bottom: 15px;
+      box-shadow: 0 0 10px rgba(255, 77, 109, 0.6);
+    }
+
+    .profile-card h2 {
+      font-size: 24px;
+      color: #333;
+    }
+
+    .email {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .info-box {
+      text-align: left;
+      margin-top: 15px;
+    }
+
+    .info-box p {
+      margin: 10px 0;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .edit-btn {
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: linear-gradient(90deg, #ff416c, #ff4b2b);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .edit-btn:hover {
+      background: linear-gradient(90deg, #ff4b2b, #ff416c);
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <img src="https://i.imgur.com/uIgDDDd.png" alt="User Photo" class="profile-pic" />
+    <h2>Bhavani Katta</h2>
+    <p class="email">bhavani@example.com</p>
+
+    <div class="info-box">
+      <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+      <p><strong>🏠 Address:</strong> Hyderabad, Telangana</p>
+      <p><strong>🍽️ Favorite Food:</strong> Paneer Biryani</p>
+      <p><strong>📅 Member Since:</strong> Jan 2023</p>
+    </div>
+
+    <button class="edit-btn">✏️ Edit Profile</button>
+  </div>
+</body>
+</html>
+

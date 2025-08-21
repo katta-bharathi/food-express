@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | Food Delivery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(120deg, #f6d365, #fda085);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+      width: 100%;
+      max-width: 400px;
+      color: #fff;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 26px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    input:focus {
+      outline: 2px solid #ffffffaa;
+      background-color: #ffffff22;
+      color: white;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #ff7e5f;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #feb47b;
+    }
+
+    .login-link {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .login-link a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .login-link a:hover {
+      color: #000;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="form-container">
+    <h2>🍴 Register to FoodieExpress</h2>
+    <form method="POST" action="/register">
+      <label for="name">Full Name</label>
+      <input type="text" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" placeholder="example@email.com" required>
+
+      <label for="password">Password</label>
+      <input type="password" name="password" placeholder="••••••••" required>
+
+      <button type="submit">Register</button>
+    </form>
+    <p class="login-link">
+      Already have an account? <a href="/">Login here</a>
+    </p>
+  </div>
+</body>
+</html>
+

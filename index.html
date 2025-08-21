@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FoodieExpress | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+    }
+    body {
+      background: #fff4e6;
+      color: #333;
+    }
+    header {
+      background: #ff6b6b;
+      padding: 1.2rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 1.8rem;
+    }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: url('https://img.freepik.com/free-photo/top-view-food-frame_23-2148723452.jpg?w=1480&t=st=1712132111~exp=1712132711~hmac=0c0feeaec7e924137f01d1f4adf20caa3f83eb5d478bb1b9b226a65b2c42281b') no-repeat center center/cover;
+      color: white;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px #00000077;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .hero a {
+      background: white;
+      color: #ff6b6b;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 25px;
+      transition: 0.3s ease;
+    }
+    .hero a:hover {
+      background: #ff6b6b;
+      color: white;
+      border: 2px solid white;
+    }
+    .search-box {
+      background: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+    .search-box input {
+      width: 50%;
+      padding: 0.6rem 1rem;
+      font-size: 1rem;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      margin-top: -2rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 2rem;
+      }
+      .search-box input {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FoodieExpress 🍔</h1>
+    <nav>
+      <a href="/login">Login</a>
+      <a href="/register">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Your Favorite Food Delivered Hot & Fast</h2>
+    <p>Order from the best restaurants in town!</p>
+    <a href="/login">Order Now</a>
+  </section>
+
+  <section class="search-box">
+    <input type="text" placeholder="🔍 Search for restaurants, dishes or cuisines..." />
+  </section>
+
+</body>
+</html>
